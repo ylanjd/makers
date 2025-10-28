@@ -69,7 +69,7 @@ print("")
 print("Function: remove_item_from_list")
 
 def remove_item_from_list(the_list, item):
-  # ...
+  del the_list[item]
   return the_list
 
 # If you have trouble here, make sure you're returning the list after removing
@@ -85,7 +85,7 @@ print("")
 print("Function: count_items_in_list")
 
 def count_items_in_list(the_list, item):
-  return # ...
+  return count(count_items_in_list())
 
 # Whereas here you'll need to return the result of the function you call, not
 # the list.

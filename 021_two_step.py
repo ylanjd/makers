@@ -37,7 +37,7 @@ print("")
 print("Function: divide_by_two_and_add_one")
 
 def divide_by_two_and_add_one(num):
-  # Divide num by two and add one to the result
+  return (num / 2) + 1
   pass # <-- This does nothing, replace it with your code
 
 check_that_these_are_equal(
@@ -51,7 +51,7 @@ print("")
 print("Function: multiply_by_forty_and_add_sixty")
 
 def multiply_by_forty_and_add_sixty(num):
-  # Multiply num by forty, and then add sixty
+  return (num * 40) + 60
   pass # <-- This does nothing, replace it with your code
 
 check_that_these_are_equal(
@@ -65,7 +65,7 @@ print("")
 print("Function: add_together_and_double")
 
 def add_together_and_double(num_a, num_b):
-  # Add together num_a and num_b, then double the result
+  return (num_a + num_b) * 2
   pass # <-- This does nothing, replace it with your code
 
 check_that_these_are_equal(

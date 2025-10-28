@@ -52,6 +52,10 @@ print("Function: add_up_numbers")
 
 # Add up all the numbers in the list
 def add_up_numbers(numbers):
+  total = 0
+  for num in numbers:
+    total += num
+  return total
   pass
 
 check_that_these_are_equal(
